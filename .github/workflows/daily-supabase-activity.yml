@@ -26,6 +26,7 @@ jobs:
               --data-urlencode "select=user_id" \
               --data-urlencode "limit=1" \
               -H "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+              -H "Authorization: Bearer $SUPABASE_PUBLISHABLE_KEY" \
               -H "Accept: application/json" \
               -o /dev/null
             sleep 3
